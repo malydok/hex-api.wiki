@@ -13,8 +13,12 @@
 ### Front-end
 - Shows a simple how-to.
 - Shows initial unconnected UI consisting of:
-  - "Create a game" button.
-- Indicates when the second player joined and launches the game.
+  - when no URL session specified:
+    - "Create a game" button,
+    - URL to copy after game created and a "Waiting for your opponent" message,
+    - indicates when the second player joined and launches the game.
+  - when URL session specified:
+    - loading and connecting screen.
 - Shows game UI when 2 players are connected:
   - the board (hexagons) with the current state of the game,
   - color of the player,
